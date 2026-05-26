@@ -1,0 +1,195 @@
+/* Align all navs to the left in the navbar */
+.nav-left-align {
+	justify-content: flex-start !important;
+	margin-left: 0 !important;
+	width: 100%;
+}
+@media (max-width: 768px) {
+	.nav-left-align.nav-dropdown-mobile {
+		flex-direction: column !important;
+		align-items: flex-start !important;
+		width: 100%;
+	}
+}
+/* Mobile Dropdown Nav for Navbar */
+@media (max-width: 768px) {
+	.nav-dropdown-mobile {
+		flex-direction: column !important;
+		align-items: flex-start !important;
+		background: #232526;
+		border-radius: 0 0 16px 16px;
+		box-shadow: 0 8px 24px 0 rgba(245,186,9,0.13);
+		width: 100%;
+		padding: 0.7rem 1rem 1rem 1rem;
+		margin-top: 0.5rem;
+		z-index: 1000;
+		animation: navDropdownFadeIn 0.22s cubic-bezier(0.4,0,0.2,1);
+	}
+	.nav-dropdown-mobile .navlink-custom {
+		width: 100%;
+		margin: 0.25rem 0;
+		padding: 0.85rem 1.1rem;
+		border-radius: 10px;
+		font-size: 1.13rem;
+		text-align: left;
+		background: transparent;
+		color: #fff !important;
+		transition: background 0.18s, color 0.18s;
+	}
+	.nav-dropdown-mobile .navlink-custom:hover {
+		background: #f5ba09;
+		color: #232526 !important;
+	}
+	.navbar-toggler {
+		border: none !important;
+		background: transparent !important;
+		color: #fff !important;
+		outline: none !important;
+		box-shadow: none !important;
+	}
+}
+
+@keyframes navDropdownFadeIn {
+	from { opacity: 0; transform: translateY(-10px); }
+	to { opacity: 1; transform: translateY(0); }
+}
+/* Responsive Register Container */
+.register-container-responsive {
+	max-width: 500px;
+	width: 100%;
+	margin: 0 auto;
+	padding: 0 1rem;
+	box-sizing: border-box;
+}
+@media (max-width: 600px) {
+	.register-container-responsive {
+		max-width: 98vw;
+		padding: 0 0.3rem;
+	}
+}
+
+/* Darker Label for Register */
+.register-label-dark {
+	color: #222831;
+	font-weight: 700;
+	font-size: 1.08rem;
+	margin-bottom: 0.5rem;
+	letter-spacing: 0.5px;
+	text-shadow: 0 1px 2px rgba(0,0,0,0.08);
+}
+
+/* Lighter Input for Register */
+.register-input-light {
+	background: #f7f7fa;
+	color: #232526;
+	border: 1.5px solid #d1d1d1;
+	border-radius: 6px;
+	font-size: 1rem;
+	padding: 0.7rem 1rem;
+	transition: border 0.2s, background 0.2s;
+	box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+.register-input-light:focus {
+	border-color: #f5ba09;
+	outline: none;
+	background: #fffbe7;
+}
+/* Navbar Flex and Enhanced Styles */
+.navbar-flex-container {
+	display: flex !important;
+	flex-direction: row;
+	align-items: center;
+	justify-content: space-between;
+	min-height: 64px;
+}
+
+.nav-flex-row {
+	display: flex !important;
+	flex-direction: row !important;
+	align-items: center;
+	margin-bottom: 0 !important;
+}
+
+.navbar-brand-flex {
+	display: flex;
+	align-items: center;
+	margin-right: 2rem;
+}
+
+.navbar-brand-custom {
+	color: #fff !important;
+	font-size: 2.2rem;
+	font-weight: 800;
+	letter-spacing: 1.5px;
+	text-shadow: 0 2px 8px rgba(0,0,0,0.18);
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	padding-right: 1.5rem;
+}
+.navbar-brand-custom .brand-accent {
+	color: #f5ba09;
+	font-weight: 900;
+	letter-spacing: 2px;
+	margin-left: 0.2rem;
+}
+.navbar-brand-custom .brand-icon {
+	font-size: 2.1rem;
+	margin-right: 0.3rem;
+	filter: drop-shadow(0 2px 4px #f5ba09aa);
+}
+
+.nav-custom .navlink-custom {
+	color: #f5ba09 !important;
+	font-weight: 600;
+	font-size: 1.1rem;
+	margin-left: 0.7rem;
+	margin-right: 0.7rem;
+	border-radius: 6px;
+	padding: 0.4rem 1.1rem;
+	transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+	display: flex;
+	align-items: center;
+}
+.nav-custom .navlink-custom:hover, .nav-custom .navlink-custom:focus {
+	background: #f5ba09;
+	color: #232526 !important;
+	text-decoration: none;
+	box-shadow: 0 2px 8px #f5ba09aa;
+}
+/* Navbar Custom Styles */
+.custom-navbar {
+	background: linear-gradient(90deg, #232526 0%, #414345 100%);
+	box-shadow: 0 4px 24px 0 rgba(31, 38, 135, 0.18);
+	border-bottom: 2px solid #f5ba09;
+	font-family: 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+}
+
+.navbar-brand-custom {
+	color: #fff !important;
+	font-size: 2rem;
+	font-weight: 700;
+	letter-spacing: 1px;
+	text-shadow: 0 2px 8px rgba(0,0,0,0.18);
+}
+.navbar-brand-custom .brand-accent {
+	color: #f5ba09;
+	font-weight: 900;
+	letter-spacing: 2px;
+}
+
+.nav-custom .navlink-custom {
+	color: #f5ba09 !important;
+	font-weight: 600;
+	font-size: 1.1rem;
+	margin-left: 0.7rem;
+	margin-right: 0.7rem;
+	border-radius: 6px;
+	padding: 0.4rem 1rem;
+	transition: background 0.2s, color 0.2s;
+}
+.nav-custom .navlink-custom:hover, .nav-custom .navlink-custom:focus {
+	background: #f5ba09;
+	color: #232526 !important;
+	text-decoration: none;
+}
